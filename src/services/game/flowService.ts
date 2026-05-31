@@ -7,6 +7,12 @@ export const flowService = {
   goToTitle(): GameFlowState {
     return 'title'
   },
+  goToInit(): GameFlowState {
+    return 'init'
+  },
+  goToGameplay(): GameFlowState {
+    return 'gameplay'
+  },
 }
 
 

@@ -13,6 +13,7 @@
     "build:renderer": "vite build",
     "build": "tsc -b && npm run build:main && npm run build:preload && npm run build:renderer",
     "build:web": "tsc -b && vite build",
+    "test": "vitest run",
     "lint": "eslint .",
     "preview": "vite preview",
     "dist:win": "npm run build && electron-builder --win",
@@ -45,7 +46,8 @@
     "globals": "^17.5.0",
     "typescript": "~6.0.2",
     "typescript-eslint": "^8.58.2",
-    "vite": "^8.0.10"
+    "vite": "^8.0.10",
+    "vitest": "^4.1.7"
   },
   "build": {
     "appId": "com.sarah.electronthreeboiler",
